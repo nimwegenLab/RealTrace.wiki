@@ -1,1 +1,1 @@
-Welcome to the RealTrace wiki!
+This wiki explains the usage of RealTrace.
