@@ -1,5 +1,5 @@
-## 1 Compile
-### 1.1 Compile locally
+
+## 1.1 Compile locally
 The following two libraries are needed:
 - nlopt (for minimization)
   - see [nlopt documentation](https://nlopt.readthedocs.io/en/latest/#download-and-installation) for installation details
@@ -10,7 +10,7 @@ Make sure the correct paths to the two libraries are set in the `Makefile`. Curr
 
 `cd src; make local`
 
-### 1.2 Compile on cluster
+## 1.2 Compile on cluster
 1. Install nlopt
 - Will install nlopt in the home directory with static linking. You can change that via `DCMAKE_INSTALL_PREFIX`, but make sure to adjust the makefile accordingly!
 ```
