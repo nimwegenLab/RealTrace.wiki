@@ -1,9 +1,10 @@
-Welcome to the RealTrace wiki.
+# Welcome to the RealTrace wiki.
 
 <img width="700" height="383"  alt="cartoon_realtrace" src="https://github.com/user-attachments/assets/e34aea7f-9f09-4d8c-a732-3b683291b449" />
 
-For a quick start, also check out the [RealTrace tutorial notebook](https://github.com/nimwegenLab/RealTrace/tree/main/RealTrace_Tutorial).
+**For a quick start, also check out the [RealTrace tutorial notebook](https://github.com/nimwegenLab/RealTrace/tree/main/RealTrace_Tutorial).**
 
+The wiki page contains the following sections:
 - [Usage Overview](https://github.com/nimwegenLab/RealTrace/wiki/1.-Usage-Overview) describes the general usage of RealTrace.
 - [Installation](https://github.com/nimwegenLab/RealTrace/wiki/2.-Installation) describes the installation of RealTrace.
 - [Likelihood Maximization](https://github.com/nimwegenLab/RealTrace/wiki/3.-Likelihood-Maximization) describes the option to run the parameter optimization. The following calculations are typically run together with this option.
